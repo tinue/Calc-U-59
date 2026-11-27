@@ -15,7 +15,7 @@ the product. The Qt app has no iCloud: cards, `ti58c.mem` and traces live in
 in Calc-U-1600 (`AppPaths`, `AppSettings::OpenFolder`).
 
 Structure follows the sibling project Calc-U-1600
-(`~/Development/sharp/Calc-U-1600/Qt6`): Widgets, AUTOMOC/AUTORCC, no `.ui`
+(`~/Development/calc-u/Calc-U-1600/Qt6`): Widgets, AUTOMOC/AUTORCC, no `.ui`
 files, QPainter rendering.
 
 Everything that isn't drawing: `reference/SharedArchitecture.md`.

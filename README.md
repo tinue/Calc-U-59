@@ -73,7 +73,7 @@ The file [`prompt/ti59-agent-prompt.md`](prompt/ti59-agent-prompt.md) is a syste
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md) for version history and release notes. This covers the apps and the web client (`Core/`, `Shared/`, `App/`, `Bridge/`, `Qt6/`, `Web/`); the website is a separate repository, [`calc-u-site`](https://github.com/tinue/calc-u-site), with its own git history and no version numbers of its own, so website-only changes aren't logged here.
+See [CHANGELOG.md](CHANGELOG.md) for version history and release notes. This covers the apps and the web client (`Core/`, `Shared/`, `App/`, `Bridge/`, `Qt6/`, `Web/`); the website is a separate repository, [`Calc-U-Site`](https://github.com/tinue/Calc-U-Site), with its own git history and no version numbers of its own, so website-only changes aren't logged here.
 
 ## License
 
@@ -195,4 +195,4 @@ Checked-in analysis the project keeps for itself, distinct from any AI tool's pr
 
 ### The user guide (not indexed here)
 
-The end-user website (linked at the top of this README) lives in its own repository, [`calc-u-site`](https://github.com/tinue/calc-u-site), with its own internal (build/design-system) documentation. It is intentionally not enumerated here: this repository points to it once, rather than indexing its pages alongside developer documentation.
+The end-user website (linked at the top of this README) lives in its own repository, [`Calc-U-Site`](https://github.com/tinue/Calc-U-Site), with its own internal (build/design-system) documentation. It is intentionally not enumerated here: this repository points to it once, rather than indexing its pages alongside developer documentation.

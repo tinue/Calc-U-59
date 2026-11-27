@@ -23,7 +23,7 @@ that area.
 2. Find **base**, the previous release tag, as the `calc-u-59-docs` skill's
    Release Documentation Update Workflow, step 1, describes. Every "this
    release" below means `base..HEAD`.
-3. In `../calc-u-site`, confirm the branch is `59/X.Y.Z`. Its rules are in that
+3. In `../Calc-U-Site`, confirm the branch is `59/X.Y.Z`. Its rules are in that
    repository's `CLAUDE.md`.
 4. Confirm both working trees are clean. If either is dirty or on another
    branch, ask before going on: your commits would mix with the user's work.
@@ -72,7 +72,7 @@ it and continue. On no, the gate stays **open**.
 ## 3. Documentation of this release
 
 Follow the `calc-u-59-docs` skill's Release Documentation Update Workflow, for
-`reference/` and for the user guide in `../calc-u-site` (with its `site-59`
+`reference/` and for the user guide in `../Calc-U-Site` (with its `site-59`
 skill). The workflow's changelog step only needs completeness here, since gate
 5 reworks the text.
 

@@ -3,7 +3,7 @@
 *Status: idea / comparison, not implemented. Compares Calc-U-59 presets
 (`.ti59` / `.ti58` / `.ti58c`, `reference/StateFileFormat.md`, as of 2.2.0)
 with the Calc-U-1600 presets (`.pc1500` / `.pc1500a` / `.pc1600`, chapter 8
-of `docs/User-Guide.md` in `../../sharp/Calc-U-1600`, format version 1), and
+of `docs/User-Guide.md` in `../Calc-U-1600`, format version 1), and
 asks two questions: could the syntax be made more equal or unified, and do
 both support the same things, adapted to their platform?*
 

@@ -19,7 +19,7 @@ the render rule, styling, the PWA and `MANIFEST.json`:
 drawing: `reference/SharedArchitecture.md`. Feature placement:
 `reference/FrontendParity.md` (the Web column).
 
-The website (https://calc-u.org/59/, repository `calc-u-site`) only
+The website (https://calc-u.org/59/, repository `Calc-U-Site`) only
 *embeds* a built `dist/`, imported from a release's `Calc-U-59-web.zip`.
 Never edit the calculator there — that copy is generated.
 

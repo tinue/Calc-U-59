@@ -28,7 +28,7 @@ with the PC-100C connected.
 
 It is built into a self-contained folder, `Web/dist/`, that does not know
 where it is hosted. The website (https://calc-u.org/59/, repository
-`calc-u-site`) embeds that folder as `59/calc/` (a release asset of this
+`Calc-U-Site`) embeds that folder as `59/calc/` (a release asset of this
 repository, or a local `Web/dist/` for testing) and mounts the calculator
 from it. This document is the contract between the two.
 
