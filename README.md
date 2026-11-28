@@ -1,5 +1,11 @@
 # Calc-U-59
 
+> **This repository is archived.** Calc-U-59 is developed in
+> [tinue/Calc-U](https://github.com/tinue/Calc-U), together with Calc-U-1600.
+> Its releases from 3.0.0 on are on [that repository's releases page](https://github.com/tinue/Calc-U/releases)
+> (tags `calc-u-59-v…`); the help and the Web version are at
+> [calc-u.org/59/](https://calc-u.org/59/). The releases up to 2.3.0 stay here.
+
 A TI-58, TI-58C, and TI-59 hardware emulator with an integrated debugger for macOS, iOS, Windows and Linux, running each calculator's original ROM.
 
 ## Purpose
